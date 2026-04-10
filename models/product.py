@@ -13,4 +13,6 @@ class Product(Base):
     sku = Column(String(100), unique=True, nullable=False)
     is_active = Column(Boolean, default=True)
     created_at = Column(TIMESTAMP, server_default=func.now())
+    shipping_on = Column(TIMESTAMP, nullable=True)
+    is_shipping = Column(Boolean, default=False)
     updated_at = Column(TIMESTAMP, server_default=func.now(), onupdate=func.now())
