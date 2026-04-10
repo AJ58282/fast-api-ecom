@@ -150,3 +150,17 @@ async def update_existing_product(
         return updated
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
+from datetime import datetime
+
+def greet():
+    today = datetime.now().strftime("%A")
+    return JSONResponse(
+        status_code=200,
+        content={
+            "message": f"hello world today is {today}"
+        }
+    )
+
+@app.get("/greet")
+async def greet():
+    return greet()
