@@ -150,3 +150,14 @@ async def update_existing_product(
         return updated
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
+
+def rename_userid(old_id: int, new_id: int) -> bool:
+    """
+    Renames a user's ID from old_id to new_id.
+
+    :param old_id: The current user ID.
+    :param new_id: The new user ID.
+    :return: True if the operation was successful, False otherwise.
+    """
+    # Implementation of renaming logic
+    pass
