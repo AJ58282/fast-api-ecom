@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "generatedAt": "2026-04-13T08:22:48.914Z",
+  "inputDir": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom",
+  "serviceCount": 1,
+  "serviceEdges": [],
+  "services": [
+    {
+      "id": "AJ58282__fast-api-ecom",
+      "name": "AJ58282__fast-api-ecom",
+      "rootDir": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom",
+      "relativeRootDir": "",
+      "aliases": [
+        "aj58282-fast-api-ecom"
+      ],
+      "properties": {},
+      "classes": [
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/core/settings.py",
+          "name": "core.settings",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/core/settings.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/db/base.py",
+          "name": "db.base",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/db/base.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/db/session.py",
+          "name": "db.session",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/db/session.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "name": "main",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/models/product.py",
+          "name": "models.product",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/models/product.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/schema/product.py",
+          "name": "schema.product",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/schema/product.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/services/db_products.py",
+          "name": "services.db_products",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/services/db_products.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/services/json_products.py",
+          "name": "services.json_products",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/services/json_products.py",
+          "line": 1
+        },
+        {
+          "id": "module:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/services/products.py",
+          "name": "services.products",
+          "kind": "module",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/services/products.py",
+          "line": 1
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "endpoints": [
+        {
+          "id": "Endpoint:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py:root:28",
+          "servicePathId": "GET:/",
+          "className": "python:main",
+          "methodName": "root",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 28,
+          "annotationName": "app.get",
+          "httpMethod": "GET",
+          "rawPath": "/",
+          "resolvedPath": "/",
+          "fullPath": "/"
+        },
+        {
+          "id": "Endpoint:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py:list_products:40",
+          "servicePathId": "GET:/products",
+          "className": "python:main",
+          "methodName": "list_products",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 40,
+          "annotationName": "app.get",
+          "httpMethod": "GET",
+          "rawPath": "/products",
+          "resolvedPath": "/products",
+          "fullPath": "/products"
+        },
+        {
+          "id": "Endpoint:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py:get_product_by_id:84",
+          "servicePathId": "GET:/products/{}",
+          "className": "python:main",
+          "methodName": "get_product_by_id",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 84,
+          "annotationName": "app.get",
+          "httpMethod": "GET",
+          "rawPath": "/products/{product_id}",
+          "resolvedPath": "/products/{}",
+          "fullPath": "/products/{}"
+        },
+        {
+          "id": "Endpoint:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py:create_product:105",
+          "servicePathId": "POST:/products",
+          "className": "python:main",
+          "methodName": "create_product",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 105,
+          "annotationName": "app.post",
+          "httpMethod": "POST",
+          "rawPath": "/products",
+          "resolvedPath": "/products",
+          "fullPath": "/products"
+        },
+        {
+          "id": "Endpoint:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py:delete_product:126",
+          "servicePathId": "DELETE:/products/{}",
+          "className": "python:main",
+          "methodName": "delete_product",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 126,
+          "annotationName": "app.delete",
+          "httpMethod": "DELETE",
+          "rawPath": "/products/{product_id}",
+          "resolvedPath": "/products/{}",
+          "fullPath": "/products/{}"
+        },
+        {
+          "id": "Endpoint:/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py:update_existing_product:139",
+          "servicePathId": "PUT:/products/{}",
+          "className": "python:main",
+          "methodName": "update_existing_product",
+          "filePath": "/Users/adith.jose.ext/Desktop/untitled folder 4/workspace/AJ58282__fast-api-ecom/main.py",
+          "line": 139,
+          "annotationName": "app.put",
+          "httpMethod": "PUT",
+          "rawPath": "/products/{product_id}",
+          "resolvedPath": "/products/{}",
+          "fullPath": "/products/{}"
+        }
+      ],
+      "clients": [],
+      "methodInteractions": [],
+      "language": "python",
+      "framework": "fastapi"
+    }
+  ]
+}
